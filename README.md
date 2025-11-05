@@ -1,5 +1,14 @@
 # AWS EKS Terraform module
 
+**About this branch/fork**.
+
+The `20.x-lune` branch is based on the latest `20.x` tag (`20.37.2`) of
+[terraform-aws-eks](https://github.com/terraform-aws-modules/terraform-aws-eks).
+
+The fork aims at supporting version 6.x of the aws provider.
+
+---
+
 Terraform module which creates Amazon EKS (Kubernetes) resources
 
 [![SWUbanner](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://github.com/vshymanskyy/StandWithUkraine/blob/main/docs/README.md)

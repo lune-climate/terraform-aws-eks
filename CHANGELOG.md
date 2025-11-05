@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## `20.x-lune` Git branch
+
+* Removed `elastic_gpu_specifications` and `elastic_inference_accelerator` support
+* Removed the aws provider < 6.x restriction, this branch should be compatible with
+  both aws 5.x and 6.x branches
+
 ## [20.37.2](https://github.com/terraform-aws-modules/terraform-aws-eks/compare/v20.37.1...v20.37.2) (2025-07-17)
 
 
